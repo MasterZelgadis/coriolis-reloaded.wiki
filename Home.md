@@ -12,3 +12,5 @@ Because I only wrote the module didn't write all the feats, items, critical effe
 Finally I added some smaller Quality of Life adjustments, like the ability to show a list of bonus effects for additional successes on a combat roll (totally configurable with own journal entries), have item traits linked to descriptive journal pages in the chat or as tooltips in the inventory, or a number field for XP in case your players are like mine and like to hoard experience points.
 
 This is not all and I keep developing this module, as I use it in my campaign. But if you have any issues or ideas for improvement, feel free to open an issue here.
+
+And now all you need to know about the different features can be found on the pages linked on the right. Have fun!
